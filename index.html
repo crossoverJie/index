@@ -16,6 +16,8 @@
     --daily-bg: #eff6ff;
     --english: #db2777;
     --english-bg: #fdf2f8;
+    --fitness: #0d9488;
+    --fitness-bg: #f0fdfa;
     --ring: rgba(28, 35, 51, 0.06);
   }
   * { box-sizing: border-box; }
@@ -67,6 +69,7 @@
   .cook .icon { background: var(--cook-bg); }
   .daily .icon { background: var(--daily-bg); }
   .english .icon { background: var(--english-bg); }
+  .fitness .icon { background: var(--fitness-bg); }
   .card-body { flex: 1 1 auto; min-width: 0; }
   .card-body h2 { margin: 0 0 4px; font-size: 17px; }
   .card-body p { margin: 0; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
@@ -118,6 +121,15 @@
         <div class="card-body">
           <h2>英语生词</h2>
           <p>生词本复习、追剧标记与字幕查词</p>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+
+      <a class="card fitness" href="./fitness/">
+        <div class="icon">🏃</div>
+        <div class="card-body">
+          <h2>跑步数据</h2>
+          <p>路跑越野、训练参赛、里程配速与赛事费用</p>
         </div>
         <span class="arrow">→</span>
       </a>
